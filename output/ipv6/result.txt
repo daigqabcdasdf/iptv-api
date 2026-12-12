@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-10 08:48:48,http://go.kdsvip.top/ysp/cctv2$订阅源
+2026-12-12 11:13:58,http://go.kdsvip.top/ysp/cctv2$订阅源
 
 📺央视频道,#genre#
 CCTV-2,http://go.kdsvip.top/ysp/cctv2$订阅源
@@ -33,7 +33,3 @@ CCTV-16,http://go.kdsvip.top/ysp/cctv16$订阅源
 三沙卫视,http://go.kdsvip.top/ysp/ssws$订阅源
 天津卫视,http://go.kdsvip.top/ysp/tjws$订阅源
 西藏卫视,http://go.kdsvip.top/ysp/xzws$订阅源
-西藏卫视,http://php.jdshipin.com/xztv.php?id=ws$订阅源
-西藏卫视,http://php.jdshipin.com/xztv.php?id=ws$订阅源
-新疆卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221225635$订阅源
-云南卫视,http://php.jdshipin.com/TVOD/hljyd.php?id=3221226444$订阅源
